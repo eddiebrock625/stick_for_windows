@@ -1,0 +1,14 @@
+﻿<Window x:Class="StickyNotesApp.FireworksEffect"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title=" 烟花特效 "
+        WindowStyle="None"
+        WindowState="Maximized"
+        Background="Transparent"
+        AllowsTransparency="True"
+        Topmost="True"
+        Loaded="Window_Loaded"
+        MouseDown="Window_MouseDown">
+
+    <Canvas x:Name="FireworksCanvas"/>
+</Window>

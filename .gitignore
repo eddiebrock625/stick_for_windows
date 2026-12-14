@@ -1,0 +1,26 @@
+# Build & publish outputs
+bin/
+obj/
+publish/
+/packages/
+
+# IDE & Editor
+.idea/
+.vs/
+*.suo
+*.user
+*.DotSettings.user
+riderModule.iml
+/_ReSharper.Caches/
+
+# Runtime database & logs
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.log
+
+# OS metadata
+Thumbs.db
+desktop.ini
+.DS_Store
